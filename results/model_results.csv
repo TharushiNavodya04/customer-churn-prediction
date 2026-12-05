@@ -1,0 +1,7 @@
+Model,Algorithm,Setting,CV F1,Accuracy,Precision,Recall,F1,ROC-AUC
+KNN_baseline,KNN,Baseline,0.5663,0.6948,0.4517,0.7005,0.5493,0.7592
+KNN_tuned,KNN,Tuned,0.6153,0.7282,0.4926,0.7968,0.6088,0.8219
+LR_baseline,Logistic Regression,Baseline,0.6296,0.736,0.5017,0.7995,0.6165,0.8403
+LR_tuned,Logistic Regression,Tuned,0.6339,0.7431,0.5103,0.7914,0.6205,0.8339
+RF_baseline,Random Forest,Baseline,0.5842,0.77,0.5661,0.5722,0.5691,0.82
+RF_tuned,Random Forest,Tuned,0.6342,0.7452,0.5128,0.8048,0.6264,0.841
