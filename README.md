@@ -44,17 +44,12 @@ jupyter notebook
 5. AI ethics considerations (Task 3)
 6. Report, limitations and future work
 
-## Progress Checklist
-- [ ] Repo and environment set up
-- [ ] EDA completed
-- [ ] Preprocessing completed
-- [ ] KNN baseline and tuned
-- [ ] Logistic Regression baseline and tuned
-- [ ] Random Forest baseline and tuned
-- [ ] Evaluation and comparison
-- [ ] Ethics section
-- [ ] Report and appendix
-- [ ] Viva preparation
+## Method
+- Stratified 80/20 train/test split (random state 42), done before preprocessing
+- ColumnTransformer: scaling for numeric features, one-hot encoding for categorical features
+- SMOTE inside an imbalanced-learn pipeline, applied to training folds only
+- 5-fold stratified cross-validation, tuned on churn-class F1
+- Fairness audit by gender and senior status, plus a cost-based decision threshold
 
 ## Author
-Your Name – Student ID
+P. Tharushi Navodya 
